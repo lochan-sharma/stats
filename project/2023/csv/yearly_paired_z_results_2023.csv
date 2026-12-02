@@ -1,2 +1,0 @@
-source_year,n,mean_rise_fraction,mean_decay_fraction,sd_rise_fraction,sd_decay_fraction,mean_difference_fraction,sd_difference_fraction,z_statistic,p_value_one_sided,reject_h0_0_05
-2023,2866,0.524502435504358,0.475497564495642,0.118679573966419,0.118679573966419,0.049004871008716,0.237359147932838,11.0527760150757,1.06269594497021e-28,1
