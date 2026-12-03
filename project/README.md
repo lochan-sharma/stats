@@ -2,21 +2,17 @@ https://raw.githubusercontent.com/rweigel/stats/refs/heads/main/project/README.m
 
 ## Related Work
 
-## Related Work
+Swalwell et al. (2018) studied how the start, peak, and end times of solar flares are recorded. They found that the reported average duration of X-class flares before May 1997 was about 2.5 times as long as it was after May 1997. Their work shows why changes in how flares are timed matter when comparing results across years.
 
-Previous studies have examined the rise and decay times of solar flares. Swalwell et al. (2018) studied the durations of solar flares and discussed how their start, peak, and end times are determined. They found that differences in how flare times were recorded could significantly affect the reported durations. They also found that the reported average durations of X-class flares before May 1997 were about 2.5 times longer than those recorded after May 1997. This is important for my project because accurate rise and decay times are necessary for reliable statistical analysis.
+Bowen et al. (2013) found that the decay phase generally lasted longer than the rise phase in their sample. The rise phase accounted for about one-third of the total flare duration, while the decay phase accounted for about two-thirds. In my 2023 dataset, the rise phase accounted for slightly more than half of the total duration on average. This difference provides a starting point for comparing flare durations across samples.
+Project Objective and Data Analysis
+I used MATLAB to compare the rise and decay times of solar flares. I started with flares observed in 2023. The mean rise time was 11.19 minutes, and the mean decay time was 10.24 minutes. I compared the two phases using density plots, box plots, and bar graphs. A paired Z-test did not find enough evidence to conclude that the mean rise time was longer than the mean decay time (\(p = 0.111\)).
 
-Bowen et al. (2013) also studied the relationship between rise and decay times. They found that the decay phase was generally longer than the rise phase in their sample and that the durations of the two phases were positively related. Their analysis showed that the rise phase accounted for about one-third of the total flare duration, while the decay phase accounted for about two-thirds. This is directly related to my project because I am comparing the average rise and decay times of solar flares observed in 2023.
+Next, I divided each flare’s rise and decay times by its total duration. I made the same types of plots for these fractions and ran a second paired Z-test. On average, the rise phase accounted for 52.43% of the total duration, while the decay phase accounted for 47.57%. This time, I rejected the null hypothesis of equal mean fractions (\(p < 0.001\)).
 
-In my dataset, the mean rise time was 11.19 minutes, while the mean decay time was 10.24 minutes. This is different from the general trend reported by Bowen et al. Their findings provide a useful comparison for understanding whether the relationship between rise and decay times varies across different samples of solar flares.
+I then repeated the analysis year by year from 1975 to 2023. The test on the normalized fractions found a significantly larger mean rise fraction in 22 of the 49 years at the 5% significance level. I also grouped flares from all years into classes A, B, C, M, and X and repeated the plots and tests for each class.
 
-## Project Objective and Data Analysis
 
-In this project, I want to compare the rise time and decay time of solar flares observed in 2023. I will use different statistical methods and tools to analyze the data and understand how the two times are related.
-
-I have started analyzing the data using MATLAB. The box plots suggests that the median rise time was also longer than the median decay time. The bar graphs further illustrate the differences between the rise and decay times of solar flares.
-
-I plan to use descriptive statistics, graphical comparisons, and statistical tests to examine the differences between rise and decay times. I also want to investigate whether these differences are statistically significant and compare my results with previous studies.
 
 ## References
 
