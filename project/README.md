@@ -5,7 +5,7 @@ https://raw.githubusercontent.com/rweigel/stats/refs/heads/main/project/README.m
 Swalwell et al. (2018) studied how the start, peak, and end times of solar flares are recorded. They found that the reported average duration of X-class flares before May 1997 was about 2.5 times as long as it was after May 1997. Their work shows why changes in how flares are timed matter when comparing results across years.
 
 Bowen et al. (2013) found that the decay phase generally lasted longer than the rise phase in their sample. The rise phase accounted for about one-third of the total flare duration, while the decay phase accounted for about two-thirds. In my 2023 dataset, the rise phase accounted for slightly more than half of the total duration on average. This difference provides a starting point for comparing flare durations across samples.
-Project Objective and Data Analysis
+##  Project Objective and Data Analysis
 I used MATLAB to compare the rise and decay times of solar flares. I started with flares observed in 2023. The mean rise time was 11.19 minutes, and the mean decay time was 10.24 minutes. I compared the two phases using density plots, box plots, and bar graphs. A paired Z-test did not find enough evidence to conclude that the mean rise time was longer than the mean decay time (\(p = 0.111\)).
 
 Next, I divided each flare’s rise and decay times by its total duration. I made the same types of plots for these fractions and ran a second paired Z-test. On average, the rise phase accounted for 52.43% of the total duration, while the decay phase accounted for 47.57%. This time, I rejected the null hypothesis of equal mean fractions (\(p < 0.001\)).
