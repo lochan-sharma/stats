@@ -10,7 +10,7 @@ I used MATLAB to compare the rise and decay times of solar flares. I started wit
 
 Next, I divided each flare’s rise and decay times by its total duration. I made the same types of plots for these fractions and ran a second paired Z-test. On average, the rise phase accounted for 52.43% of the total duration, while the decay phase accounted for 47.57%. This time, I rejected the null hypothesis of equal mean fractions (\(p < 0.001\)).
 
-I then repeated the analysis year by year from 1975 to 2023. The test on the normalized fractions found a significantly larger mean rise fraction in 22 of the 49 years at the 5% significance level. I also grouped flares from all years into classes A, B, C, M, and X and repeated the plots and tests for each class.
+I then repeated the analysis year by year from 1975 to 2023. The test on the normalized fractions found a significantly larger mean rise fraction in 22 of the 49 years at the 5% significance level. I also grouped flares  into classes A, B, C, M, and X and repeated the plots and tests for each class.
 
 
 
